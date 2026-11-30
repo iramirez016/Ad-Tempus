@@ -1,0 +1,287 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 7911,
+    "sha256": "96724584a5ecefb85931b095355f293b22836e37306669a5338387c895c85a59"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 433,
+    "sha256": "3084a319c0e07ee6056a18749c224127d1160467b85647f47ca6f1b901e7940b"
+  },
+  {
+    "path": ".mise.toml",
+    "bytes": 48,
+    "sha256": "f2c93c53b1b2ce9bb09cde605ef49f0ba4cc8b5e9b4dfdb9bbf5833ea8742e32"
+  },
+  {
+    "path": "figma-image-loader.ts",
+    "bytes": 100,
+    "sha256": "5f33ca3858c1889bcbebeaff81e4e0a88615fdf3d49bde469a38dc0a951e2ccc"
+  },
+  {
+    "path": "next-env.d.ts",
+    "bytes": 296,
+    "sha256": "0f70629890b72a0a82e91972cc032c04b658b26c265373cb711cf576bfbf8fcc"
+  },
+  {
+    "path": "next.config.ts",
+    "bytes": 3113,
+    "sha256": "c24044c8d1bc1c31c5e725d52f3fee179899fd9374e9935e0506838e9833c285"
+  },
+  {
+    "path": "oxfmt.config.ts",
+    "bytes": 248,
+    "sha256": "c22653e264dae600bd470ab7a4f3432f24fd69752fdeb54f1838126ab4b1fc4c"
+  },
+  {
+    "path": "package.json",
+    "bytes": 1779,
+    "sha256": "2f4476dbb6b0d992740bad4803e6457b5b0bd9c626fb8b47b720b09c0ff025b1"
+  },
+  {
+    "path": "pnpm-lock.yaml",
+    "bytes": 251554,
+    "sha256": "c3252d83e84e68b3dd9423045808fcc785b4dd6285473ba2d775d745d7da7ee5"
+  },
+  {
+    "path": "pnpm-workspace.yaml",
+    "bytes": 199,
+    "sha256": "4195e719152b68fc8bb6250c8994b517ff8872d6870a32dd2a605f5feba09ba3"
+  },
+  {
+    "path": "postcss.config.mjs",
+    "bytes": 144,
+    "sha256": "54b5708e687b8c9ecc8dbeebf29801dbec1213f890c5e018d7ca9c1541a6f7e3"
+  },
+  {
+    "path": "public/echoes-of-titan.png",
+    "bytes": 1661049,
+    "sha256": "096628b9387b68cfc34e1a5b8d2842ebc2b989f33c365febb50b5a07276fdd59"
+  },
+  {
+    "path": "public/favicon.svg",
+    "bytes": 654,
+    "sha256": "c6e360ae651ab73b14bd831e2eb97f1f10f9f796b044f2397e9bfe6a9e8acf59"
+  },
+  {
+    "path": "public/preview-keyboard-compat.js",
+    "bytes": 572,
+    "sha256": "0b622cf7e9f753694e3dd05be91ca344c0d8e98c0a31a613fee66bb3f2b70e08"
+  },
+  {
+    "path": "public/previews/afterglow.png",
+    "bytes": 1541217,
+    "sha256": "b36ebd2dfc57ef2688b7d2a1e715ba60d2f57639fc17f99959dca0435c4505c8"
+  },
+  {
+    "path": "public/previews/reckoning.png",
+    "bytes": 1697333,
+    "sha256": "6356e51da787380ef2fceb2e8138c0fd2be65761b0cc558829aaa08c0f3d18a3"
+  },
+  {
+    "path": "public/previews/signal.png",
+    "bytes": 1551137,
+    "sha256": "e9a98e8e7f2bfb942ec0381e58662c9bda3cfdfd953c68654ec13e00afc866bb"
+  },
+  {
+    "path": "public/vendor/alasql-4.23.4.min.js",
+    "bytes": 540522,
+    "sha256": "f93728e769c881defe4e1765e5a30bbc82e56749bb2bf26992894efcbec06b30"
+  },
+  {
+    "path": "public/vendor/alasql-LICENSE.txt",
+    "bytes": 1097,
+    "sha256": "d2afd6555e9ff0cc0ce8f9fc11ae510b014a13f040daff418d574dfc9adf9c6d"
+  },
+  {
+    "path": "src/app/(frontend)/.figma/make/[asset]/route.ts",
+    "bytes": 947,
+    "sha256": "90a9d20f4717e852103da9e51499d1d418fc45f53ac01b99df0106cefa9522be"
+  },
+  {
+    "path": "src/app/(frontend)/actions.ts",
+    "bytes": 3416,
+    "sha256": "82ee1700cf5cf88e55302dc747060a428cb36c47225d890fe4aa479a42775e03"
+  },
+  {
+    "path": "src/app/(frontend)/layout.tsx",
+    "bytes": 2844,
+    "sha256": "07ec1279a4f4361e369641d7870bbe8b235914443f61c49f090cd0c1e6e2f2f5"
+  },
+  {
+    "path": "src/app/(frontend)/not-found.tsx",
+    "bytes": 821,
+    "sha256": "2a52e6d17c88ae338d2de2f4919e084a94bdcece02279255633586a925613482"
+  },
+  {
+    "path": "src/app/(frontend)/page.tsx",
+    "bytes": 2835,
+    "sha256": "60e19e6dce07324e054d191c47773e2d75b10c114b01703d3760d63d2764c93d"
+  },
+  {
+    "path": "src/app/(frontend)/styles.css",
+    "bytes": 33763,
+    "sha256": "3b6eed4318e403a8df698a076c9e6b0e3f72c66a55ac9784785a7edd87a85c4e"
+  },
+  {
+    "path": "src/app/(payload)/admin/[[...segments]]/not-found.tsx",
+    "bytes": 690,
+    "sha256": "93b16da5608a04e7edb36620942f1658640afaaf478b9184d0126351f4cb3ebd"
+  },
+  {
+    "path": "src/app/(payload)/admin/[[...segments]]/page.tsx",
+    "bytes": 674,
+    "sha256": "97c4de928bde71bc0696117a6a3aced33525518854fe9ebf98dccc80f22eae43"
+  },
+  {
+    "path": "src/app/(payload)/admin/importMap.js",
+    "bytes": 8317,
+    "sha256": "279afe0e2dd1291f401940a3b7e7cdbf97f3b0d635d4b723729aebe174e044dd"
+  },
+  {
+    "path": "src/app/(payload)/admin/logout/route.ts",
+    "bytes": 911,
+    "sha256": "aa5662a1ffc20f63b637e2a9db543985233aa9ea3fa7bfab97ac6fccd4bbb9b4"
+  },
+  {
+    "path": "src/app/(payload)/api/[...slug]/route.ts",
+    "bytes": 509,
+    "sha256": "7804220dade458228ec107f989affb535f2d48e7da76b0a7313e7a6ed2725145"
+  },
+  {
+    "path": "src/app/(payload)/api/graphql/route.ts",
+    "bytes": 274,
+    "sha256": "9772e917531760cadc4c845d151f278e97cb2809bf79e7a1bb51ad11207928e6"
+  },
+  {
+    "path": "src/app/(payload)/api/graphql-playground/route.ts",
+    "bytes": 264,
+    "sha256": "d6600ee1da46c814b1ac9bbe0e892701d15b74daf44ea6129b6c4fbb98f5cc91"
+  },
+  {
+    "path": "src/app/(payload)/custom.css",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/app/(payload)/layout.tsx",
+    "bytes": 857,
+    "sha256": "d5b3ce51dd197870aa7d15d9ed80c41fcdfe93458de8082367a8a215bf2054dc"
+  },
+  {
+    "path": "src/app/.well-known/oauth-protected-resource/[[...path]]/route.ts",
+    "bytes": 335,
+    "sha256": "c3d9e02c801988464a8adf2a40c6f26988c8c83756a479ee5a0f60cfe4017686"
+  },
+  {
+    "path": "src/collections/Admins.ts",
+    "bytes": 476,
+    "sha256": "163c8a0435148fec60ac75f23551586239796c8d444df2311bf99a5519c0cf30"
+  },
+  {
+    "path": "src/collections/Folders.ts",
+    "bytes": 262,
+    "sha256": "10a431137274b4e596a86fb16622c54dc091f70965c6fa9d4d01bc5d5c7e686f"
+  },
+  {
+    "path": "src/collections/Media.ts",
+    "bytes": 559,
+    "sha256": "be956f0933dd44f995344768645fd7b69057507c038b6192b01c374b1595488f"
+  },
+  {
+    "path": "src/collections/Movies.ts",
+    "bytes": 1162,
+    "sha256": "b6a81e1f738cfed1ae4a6277f266c9503251fddc4d2d41b428ada8225608d2a0"
+  },
+  {
+    "path": "src/collections/Showtimes.ts",
+    "bytes": 1446,
+    "sha256": "09b1ec716f6466880e4e797a800107856d1ed812d203a60b99769e7f4221a5b5"
+  },
+  {
+    "path": "src/collections/Tags.ts",
+    "bytes": 253,
+    "sha256": "2fa12ca0fd0ff09a0d90a6024bfa16bab844d2d48387773897b293cff0c6eb11"
+  },
+  {
+    "path": "src/collections/Theaters.ts",
+    "bytes": 1203,
+    "sha256": "399704fc691aac23f61752a688817d0a0bd956abbfc57c9c1e229c49f3105f7e"
+  },
+  {
+    "path": "src/collections/Users.ts",
+    "bytes": 2059,
+    "sha256": "30ba4235ccd43d6c5a2ee83912c80f891f6ea4fda8a70e0481a6f6d8226f52f0"
+  },
+  {
+    "path": "src/components/DemoFilters.tsx",
+    "bytes": 5305,
+    "sha256": "1a50435b7149ae151776b817490f3f5dad7260995bc00e064655e80e4e831678"
+  },
+  {
+    "path": "src/components/LumenApp.tsx",
+    "bytes": 27669,
+    "sha256": "b1f6888f6220bf1396f50fd9b4e839b2ecd20a9689dd4b87adc9e6930a456826"
+  },
+  {
+    "path": "src/components/MovieCatalog.tsx",
+    "bytes": 3392,
+    "sha256": "f0d021b5d217c14f362ecb76191a7603bbfb4fae24ebcf643cf63f9306fe2d9a"
+  },
+  {
+    "path": "src/components/MoviePreview.tsx",
+    "bytes": 4472,
+    "sha256": "29b1003d6e8254956d4aae3d04cee8885c6dd4f7fc4686113aa80d3b038f7874"
+  },
+  {
+    "path": "src/components/RightMomentLogo.tsx",
+    "bytes": 725,
+    "sha256": "dce780eb3d26eb6876ee7f140fd90a06e037af7ccc958ac84de26b26fc0bac2c"
+  },
+  {
+    "path": "src/lib/app-auth.ts",
+    "bytes": 1310,
+    "sha256": "c72d9097f75a111b4a5c71396060b680cc5bd3cfb03c7f2e1b5ac12fd57978af"
+  },
+  {
+    "path": "src/lib/demo-showtimes.ts",
+    "bytes": 2434,
+    "sha256": "9d4486cdbacd9eb96aa4f3e4129f7491d922134ccf1681dad8a1d58c89c99507"
+  },
+  {
+    "path": "src/lib/make-custom-code.tsx",
+    "bytes": 1868,
+    "sha256": "09e6a0c690de3133d18abff945e73c5a4536ada889071ac3cf99d3f2d3e792a7"
+  },
+  {
+    "path": "src/lib/make-site-settings.ts",
+    "bytes": 680,
+    "sha256": "0bfbf9a47be5adf6a31297d3f3893bfb5b98c1dca62d29c1f1a1718a2dd212e6"
+  },
+  {
+    "path": "src/lib/movie-categories.ts",
+    "bytes": 708,
+    "sha256": "f6fec7858ebcd8f255e318e307fab52838526ecafaf5948cdaa874b1465e9a6e"
+  },
+  {
+    "path": "src/lib/payload.ts",
+    "bytes": 2965,
+    "sha256": "5e6e20696437ff8e7ef12e42fe6fbd8ead409ec4f924062dcbcf8c473447626f"
+  },
+  {
+    "path": "src/payload-types.ts",
+    "bytes": 27084,
+    "sha256": "cc01bedede73a181b8e1ed2aa7cc98390b3d41addb9ae798700283b9bfb8ab30"
+  },
+  {
+    "path": "src/payload.config.ts",
+    "bytes": 1458,
+    "sha256": "01ba894fffd3ba9b22caf58df91f361e1c9830d3d8d2b226acd82bb7b8547cff"
+  },
+  {
+    "path": "tsconfig.json",
+    "bytes": 701,
+    "sha256": "f88f6820614f0f7d2aabce482e3c6256acddfdab965995a2daf0da32a28cbb54"
+  }
+]
