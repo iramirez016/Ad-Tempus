@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <title>Ad Tempus — The Right Moment</title>
-  <rect width="48" height="48" rx="11" fill="#11110f"/>
-  <circle cx="24" cy="24" r="20" fill="none" stroke="#dfb74f" stroke-width="2"/>
-  <path d="M24 7v3M41 24h-3M24 41v-3M7 24h3" stroke="#dfb74f" stroke-width="2" stroke-linecap="round"/>
-  <path d="M19 15v18l15-9-15-9Z" fill="#dfb74f" fill-opacity=".14" stroke="#dfb74f" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M19 15v9h15" fill="none" stroke="#dfb74f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="19" cy="24" r="1.8" fill="#dfb74f"/>
-</svg>
