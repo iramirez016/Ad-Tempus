@@ -70,3 +70,10 @@ node_modules/
 
 #firebase-applet-config
 firebase-applet-config.json
+
+# Terraform local state and variables
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfplan
