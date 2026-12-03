@@ -37,6 +37,11 @@ The generated config is consumed by `src/lib/firebase.ts` and
 `src/lib/firebase-admin.ts`. Re-run `terraform apply` after changing the
 Firebase app configuration.
 
+For Firebase App Hosting, configure the `VITE_FIREBASE_*` values from the
+generated config as build-time environment variables. Set `FIREBASE_PROJECT_ID`
+for the server-side Firebase Admin SDK at runtime. The client API key is
+intentionally included in the browser bundle; it is not a private credential.
+
 Do not commit `terraform.tfvars`, Terraform state, or
 `firebase-applet-config.json`. The Firebase web API key is client configuration,
 not a service-account credential; Firebase authorization must still be enforced
