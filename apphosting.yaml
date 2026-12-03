@@ -1,0 +1,40 @@
+scripts:
+  buildCommand: npm ci && npm run build
+  runCommand: npm run start
+
+env:
+  - variable: VITE_FIREBASE_API_KEY
+    value: "REPLACE_WITH_FIREBASE_WEB_API_KEY"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: VITE_FIREBASE_AUTH_DOMAIN
+    value: "gen-lang-client-0574570254.firebaseapp.com"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: VITE_FIREBASE_PROJECT_ID
+    value: "gen-lang-client-0574570254"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: VITE_FIREBASE_APP_ID
+    value: "1:160798133275:web:0f18f96dc3f63315027cbe"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: VITE_FIREBASE_STORAGE_BUCKET
+    value: "gen-lang-client-0574570254.firebasestorage.app"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: VITE_FIREBASE_MESSAGING_SENDER_ID
+    value: "160798133275"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: FIREBASE_PROJECT_ID
+    value: "gen-lang-client-0574570254"
+    availability:
+      - BUILD
+      - RUNTIME
